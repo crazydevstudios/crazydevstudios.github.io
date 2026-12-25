@@ -111,7 +111,7 @@
     <p class="meta">
       <strong>App:</strong> Merge 2048 (<code>com.crazydev.merge2048</code>)<br>
       <strong>Developer:</strong> Crazy Dev Studios<br>
-      <strong>Effective Date:</strong> December 22, 2026
+      <strong>Effective Date:</strong> December 25, 2026
     </p>
 
     <p>
@@ -128,25 +128,28 @@
 
     <h3>Local Device Storage</h3>
     <p>
-      Your current game board, best score, move undo history, and theme preference (Light / Dark / Auto) are
-      stored locally on your device using standard app storage. You can delete this data at any time by
-      clearing the app's storage in your Android device settings or uninstalling the app.
+      Your current game board, best score, move undo history, remaining undos, local achievement unlock status,
+      and theme preference (Light / Dark / Auto) are stored locally on your device using standard app storage.
+      You can delete this data at any time by clearing the app's storage in your Android device settings or
+      uninstalling the app.
     </p>
 
     <h3>Google Play Games Services</h3>
     <p>
-      If you choose to sign in to <strong>Google Play Games</strong> to use the optional leaderboard feature:
+      If you choose to sign in to <strong>Google Play Games</strong> to use the optional leaderboard and
+      achievements features:
     </p>
     <ul>
       <li>
-        Your Google Play Games player profile and high score are handled directly by Google LLC under the
+        Your Google Play Games player profile, high scores, and unlocked achievement progress are handled directly
+        by Google LLC under the
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
         and
         <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>.
       </li>
       <li>
-        Merge 2048 only submits your best integer score to the configured Google Play Games leaderboard and
-        displays Google's standard leaderboard screen.
+        Merge 2048 submits your best integer score to the Google Play Games leaderboard, unlocks earned
+        achievements, and displays Google's standard leaderboard and achievements screens.
       </li>
       <li>You can play Merge 2048 offline without signing in to Google Play Games.</li>
       <li>
@@ -158,7 +161,22 @@
 
     <h2>Advertising &amp; Analytics</h2>
     <p>
-      Merge 2048 does not include third-party advertising SDKs or third-party behavioral tracking analytics.
+      Merge 2048 displays <strong>optional rewarded video ads</strong> (only when you choose to watch an ad to
+      earn extra undos) powered by <strong>Google AdMob</strong> (<code>react-native-google-mobile-ads</code>),
+      configured to request non-personalized ads (<code>requestNonPersonalizedAdsOnly: true</code>).
+    </p>
+    <p>
+      To serve ads, measure ad performance, and prevent fraud or abuse, the Google Mobile Ads SDK may
+      automatically collect and transmit device identifiers (such as the Android Advertising ID), coarse
+      IP-based approximate location, app interaction events (such as ad impressions and clicks), and basic
+      device and diagnostic information to Google LLC in accordance with the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+      and
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+    </p>
+    <p>
+      You can reset or delete your Android Advertising ID at any time in your device's
+      <strong>Settings &rarr; Google &rarr; Ads</strong> (or <strong>Settings &rarr; Privacy &rarr; Ads</strong>).
     </p>
 
     <h2>Children's Privacy</h2>
@@ -168,8 +186,8 @@
 
     <h2>Security</h2>
     <p>
-      Merge 2048 stores your gameplay progress locally on your device. Any optional communication with
-      Google Play Games Services is encrypted in transit over HTTPS by Google Play Services.
+      Merge 2048 stores your gameplay progress locally on your device. Communication with Google Play Games
+      Services and Google AdMob is encrypted in transit over HTTPS.
     </p>
 
     <h2>Changes to This Privacy Policy</h2>
