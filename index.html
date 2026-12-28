@@ -12,6 +12,7 @@
       --muted: #776e65;
       --border: #e6dfd5;
       --tile: #edc22e;
+      --arcade: #0ea5e9;
       --accent: #8f7a66;
       --accent-hover: #776e65;
     }
@@ -23,6 +24,7 @@
         --muted: #9a9aa3;
         --border: #3a3d47;
         --tile: #d4a20f;
+        --arcade: #22f3ff;
         --accent: #7f8ff8;
         --accent-hover: #9aa7fa;
       }
@@ -71,6 +73,10 @@
       border-radius: 6px;
       margin-bottom: 10px;
     }
+    .badge-arcade {
+      background: var(--arcade);
+      color: #070b16;
+    }
     h2 {
       margin: 0 0 8px;
       font-size: 1.35rem;
@@ -99,8 +105,21 @@
   <main>
     <header>
       <h1>Crazy Dev Studios</h1>
-      <p class="subtitle">Clean, fun mobile puzzle games for Android.</p>
+      <p class="subtitle">Clean, fun mobile puzzle &amp; arcade games for Android.</p>
     </header>
+
+    <section class="card">
+      <div class="badge badge-arcade">ARCADE</div>
+      <h2>Cyber Raptor</h2>
+      <p>
+        Dash, jump, and fast-fall through four dynamic synthwave biomes in this fast retro pixel-art infinite
+        runner! Collect Data Coins, unlock 6 Cyber-Raptor chassis skins, grab Shields, Magnets &amp; Phase-Dash
+        power-ups, and compete on Google Play Games leaderboards &amp; achievements.
+      </p>
+      <p>
+        <a href="./cyber-raptor-privacy.html">Privacy Policy for Cyber Raptor</a>
+      </p>
+    </section>
 
     <section class="card">
       <div class="badge">2048</div>
